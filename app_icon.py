@@ -1,8 +1,8 @@
 """
-Draws the Tap to skip icon: a round badge with a "skip to next" glyph.
+Draws the Auto Skip icon: a round badge with a "skip to next" glyph.
 
 Used by the tray icon at run time, and by the build to make the .exe icon:
-    python tapicon.py icon.ico
+    python app_icon.py icon.ico
 """
 import sys
 

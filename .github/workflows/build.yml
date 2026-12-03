@@ -1,4 +1,4 @@
-name: Build Tap to skip (Windows exe)
+name: Build Auto Skip (Windows exe)
 
 on:
   push:
@@ -21,10 +21,10 @@ jobs:
 
       - name: Build
         run: |
-          python tapicon.py icon.ico
-          pyinstaller --onefile --noconsole --icon icon.ico --hidden-import pystray._win32 --name tap_to_skip tap_to_skip.py
+          python app_icon.py icon.ico
+          pyinstaller --onefile --noconsole --icon icon.ico --hidden-import pystray._win32 --name auto_skip auto_skip.py
 
       - uses: actions/upload-artifact@v4
         with:
-          name: tap_to_skip-windows
-          path: dist/tap_to_skip.exe
+          name: auto_skip-windows
+          path: dist/auto_skip.exe
